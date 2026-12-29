@@ -39,6 +39,13 @@
 
 ## Change Log:
 
+- 2026.12.29
+	- Update OpenCore to 1.0.8, rebuild config.plist for OpenCore 1.0.8 schema.
+	- Update Kext: Lilu 1.7.2, VirtualSMC 1.3.8, WhateverGreen 1.7.1, AppleALC 1.9.8, HibernationFixup 1.5.4, VoodooPS2Controller 2.3.7, IntelBluetoothFirmware 2.4.0, BlueToolFixup 2.7.2, RestrictEvents 1.1.6.
+	- Wi-Fi: replace AirportItlwm with ForbiddenItlwm 0.8.0-alpha.2 (Sequoia 15.8 / Tahoe 26 builds by MinKernel/MaxKernel) + BTLEAdvFixup 0.9.15, itlwm 2.3.0 kept as disabled fallback. IntelBTPatcher and IntelBluetoothInjector removed.
+	- Add `-btleadv` to boot-args (AirDrop / Bluetooth LE advertising).
+	- Add ResetNvramEntry.efi and ToggleSipEntry.efi drivers; picker changed to Builtin (no OpenCanopy resources shipped).
+
 - 2021.11.05
 	- Update Kext & OC0.7.6.
 
